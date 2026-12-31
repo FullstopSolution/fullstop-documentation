@@ -1,8 +1,15 @@
-# Product guides
+# Fullstop Solution product guides
+
+[![fullstop-documentation checks](https://github.com/FullstopSolution/fullstop-documentation/actions/workflows/checks.yml/badge.svg)](https://github.com/FullstopSolution/fullstop-documentation/actions/workflows/checks.yml)
+
 
 Find PDF, device security and game guides, release notes and support for Fullstop Solution apps.
 
 ![Product guides overview](preview.png)
+
+## F Cleaner
+
+[Review Android storage safely](f-cleaner.md) before moving duplicates to Trash. The submitted build is awaiting Google Play approval.
 
 ## Fullstop PDF Suite
 
@@ -17,6 +24,8 @@ Use [MacSentinel](https://www.fullstopsolution.in/macsentinel) to review Mac set
 Install [Wildwake](https://www.fullstopsolution.in/wildwake) from the official listing. Launch once, then test offline play in airplane mode. Keep your installation until you have confirmed how to preserve your save.
 
 ## Release notes
+
+**F Cleaner for Android · 1.2.1 (build 6), submitted** · [Read the submission notes](f-cleaner.md).
 
 The initial documentation snapshot covers PDF workflows, settings reviews and offline play. For app updates, follow the store links on each product page and check the version for your platform.
 
@@ -34,4 +43,4 @@ Run `node test.cjs` with Node 22 or later. [Contact support](https://www.fullsto
 
 ## Related projects
 
-[sha256 calculator](https://github.com/FullstopSolution/fullstop-sha256-calculator) · [qr generator](https://github.com/FullstopSolution/fullstop-qr-generator) · [privacy tools](https://github.com/FullstopSolution/fullstop-privacy-tools)
+[SHA-256 calculator](https://github.com/FullstopSolution/fullstop-sha256-calculator) · [QR generator](https://github.com/FullstopSolution/fullstop-qr-generator) · [Privacy tools](https://github.com/FullstopSolution/fullstop-privacy-tools)
